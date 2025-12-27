@@ -1,0 +1,12 @@
+name: Domain Pool Test123
+vendor: ''
+product: ''
+protocol: http
+default_port:
+  - '80'
+  - '443'
+focus: false
+rule: []
+tag:
+  - http
+opsec: false
